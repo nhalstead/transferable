@@ -94,7 +94,7 @@ trait TransferableRelationship
 			// 	return $relation->getForeignKeyName();
 
 			default:
-				throw new FailedToResolveRelationship("Can't resolve relationship", $relation);
+				throw new FailedToResolveRelationship("Can't resolve relationship: ".get_class($relation));
 		}
 	}
 
